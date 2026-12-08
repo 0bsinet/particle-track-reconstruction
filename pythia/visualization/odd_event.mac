@@ -1,0 +1,25 @@
+# ACTS initializes Geant4 and sends one Geant4 event per ACTS event, so this
+# macro only configures the viewer; it does not call /run/initialize or
+# /run/beamOn.
+
+# Open the OpenGL viewer enabled in the Geant4 build.
+/vis/open OGLIX
+
+# Draw the detector's world volume.
+/vis/drawVolume
+
+# Use outlines so particle paths remain visible inside the detector.
+/vis/viewer/set/style wireframe
+
+# Set the camera direction. Theta and phi are angles in degrees.
+/vis/viewer/set/viewpointThetaPhi 70 20
+
+# Add Geant4 particle trajectories to the scene. This also enables trajectory
+# storage, which is off by default and adds some memory and runtime overhead.
+/vis/scene/add/trajectories
+
+# Show one event at a time rather than overlaying events.
+/vis/scene/endOfEventAction refresh
+
+# Finish drawing the geometry and apply the viewer settings.
+/vis/viewer/flush

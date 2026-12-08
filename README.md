@@ -110,8 +110,4 @@ under development.
 
 ## Known issue
 
-Some Pythia decays produce particles at vertices outside the ODD tracking
-volume. Fatras then reports `No start volume could be resolved` for those
-particles. The treatment of long-lived particles and displaced decays is still
-under investigation; current simulation output should be interpreted with
-that limitation in mind.
+OGLIX warnings regarding large geometry of the ODD.
